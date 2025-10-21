@@ -1,0 +1,1 @@
+# belajar-java-sealed-class
